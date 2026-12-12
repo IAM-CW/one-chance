@@ -6,6 +6,12 @@ It is built for banks and fintechs, who switch it on inside their own apps, star
 
 **Live page:** https://iam-cw.github.io/one-chance/
 
+## Demo for banks
+
+The [One Chance demo](https://iam-cw.github.io/one-chance/demo/) runs on a made-up bank called Iroko Bank. A person sets a normal PIN and a secret robbery PIN. Both PINs show the same "transfer successful" receipt, so a robber sees nothing unusual. The robbery PIN also records the person's location and gets an alert ready for up to three trusted contacts.
+
+On the web the person presses send on the alert. An Android app could send it silently. Holding the money and tracing the receiving account is the part a bank adds inside its own system.
+
 ## Safety kit
 
 The free [One Chance Safety Kit](https://iam-cw.github.io/one-chance/kit/) works today, with no bank changes needed:
