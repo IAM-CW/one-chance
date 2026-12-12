@@ -6,6 +6,18 @@ It is built for banks and fintechs, who switch it on inside their own apps, star
 
 **Live page:** https://iam-cw.github.io/one-chance/
 
+## Safety kit
+
+The free [One Chance Safety Kit](https://iam-cw.github.io/one-chance/kit/) works today, with no bank changes needed:
+
+- Block your bank account in one tap, with codes checked on each bank's own website.
+- Send your location to up to three trusted people by WhatsApp or text.
+- Steps to get ready before anything happens, and a checklist for after a robbery.
+
+Contacts are saved only on the person's own phone. Nothing is sent to a server.
+
+## Prototype
+
 A full working prototype is shown privately to banks, partners and investors. For a walkthrough, contact Princess Akpan-Will on [LinkedIn](https://linkedin.com/in/princess-akpan-will).
 
 ## About
