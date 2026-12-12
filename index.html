@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>One Chance by CW Labs</title>
+<meta name="description" content="One Chance is a safety feature for banking apps that protects people who are forced to open their app during a robbery. A CW Labs product.">
+<meta name="author" content="Princess Akpan-Will">
+<meta property="og:title" content="One Chance by CW Labs">
+<meta property="og:description" content="A safety feature for banking apps that protects people who are forced to open their app during a robbery.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23f4c3d3' stroke='%2316121a' stroke-width='4'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-weight='800' font-size='24' text-anchor='middle' fill='%2316121a'%3E1C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --ink:#16121a; --paper:#fdf7f9; --pink:#f4c3d3; --pink-deep:#d9789a; --pink-soft:#fbe6ee;
+  --line:#ead7df; --muted:#6e5f67; --card:#ffffff;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Figtree","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --ink:#f6eef2; --paper:#151116; --pink:#f0b7cb; --pink-deep:#f08fb2; --pink-soft:#2b1e25;
+  --line:#3a2c34; --muted:#b9a8b1; --card:#1f1920; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;
+  padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:0 56px}
+.wrap{max-width:960px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);line-height:1.1;margin:0;text-wrap:balance}
+.brand{display:flex;align-items:center;gap:12px;padding-top:36px}
+.mark{width:44px;height:44px;border-radius:50%;background:var(--pink);display:grid;place-items:center;border:2px solid var(--ink)}
+.mark span{font-family:var(--f-display);font-weight:800;font-size:18px;color:#16121a}
+.brand small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.brand strong{font-family:var(--f-display);font-size:20px}
+.hero{padding-block:48px 40px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(36px,6.5vw,64px);font-weight:800;letter-spacing:-.02em;max-width:16ch}
+.hero h1 em{font-style:normal;background:var(--pink);color:#16121a;padding:0 .15em;border-radius:6px}
+.hero p{color:var(--muted);max-width:58ch;margin:20px 0 0;font-size:18px}
+section{padding-top:48px}
+section>h2{font-size:clamp(26px,4vw,34px);margin-bottom:10px}
+section>p{max-width:62ch;margin:0;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.box h3{font-size:19px;margin-bottom:8px}
+.box p{margin:0;font-size:15.5px}
+.num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--pink);color:#16121a;font:800 15px var(--f-display);margin-bottom:12px}
+.status{background:var(--pink-soft);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:22px}
+.status p{margin:0}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><div class="mark"><span>1C</span></div><div><small>by CW Labs</small><strong>One Chance</strong></div></div>
+
+  <header class="hero">
+    <h1>Every robbery becomes the robber's <em>one chance</em>.</h1>
+    <p>One Chance is a safety feature for banking apps. It protects people who are forced to open their bank app and send money during a robbery, and it makes that money much harder for the robber to keep.</p>
+  </header>
+
+  <section>
+    <h2>The problem</h2>
+    <p>In Nigeria, "one chance" robbers pick people up in fake taxis and buses, then force them to open their banking apps, send money and even take out loans on the spot. Victims lose their savings and can be left with debts they never chose. Today, once the money leaves the account, it is usually gone.</p>
+  </section>
+
+  <section>
+    <h2>How it helps</h2>
+    <div class="grid">
+      <div class="box"><span class="num">1</span><h3>A safe way to comply</h3><p>The victim does what the robber says, but in a way that quietly tells the bank they are in danger. Nothing on the screen gives this away.</p></div>
+      <div class="box"><span class="num">2</span><h3>The bank acts in seconds</h3><p>Behind the scenes, the bank protects the victim's money and credit and gets help on the way, while the robber sees nothing unusual.</p></div>
+      <div class="box"><span class="num">3</span><h3>The money comes back</h3><p>Once the victim is safe and the case is confirmed, the bank works to return what was taken and hands the trail to the police.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who it is for</h2>
+    <p>One Chance is built for banks and fintechs, who switch it on inside their own apps. Customers never have to download anything new or pay for a subscription. It starts in Nigeria, and the idea works anywhere people are forced to hand over money through their phones.</p>
+  </section>
+
+  <section>
+    <h2>Where it stands</h2>
+    <div class="status"><p>A full working prototype exists and is shown privately to banks, partners and investors. If you work at a bank, a fintech or a fund and would like a walkthrough, contact Princess Akpan-Will on <a href="https://linkedin.com/in/princess-akpan-will">LinkedIn</a>.</p></div>
+  </section>
+
+  <footer>One Chance is a CW Labs product, designed by Princess Akpan-Will.</footer>
+</div>
+</body>
+</html>
