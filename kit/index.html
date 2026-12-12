@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>One Chance Safety Kit by CW Labs</title>
+<meta name="description" content="Free tools for Nigerians: block your bank account in one tap, alert someone you trust, lower your limits and know what to do after a robbery. A CW Labs project.">
+<meta name="author" content="Princess Akpan-Will">
+<meta property="og:title" content="One Chance Safety Kit">
+<meta property="og:description" content="Block your bank account in one tap, alert someone you trust, and know what to do after a robbery.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23f4c3d3' stroke='%2316121a' stroke-width='4'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-weight='800' font-size='24' text-anchor='middle' fill='%2316121a'%3E1C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --ink:#16121a; --paper:#fdf7f9; --pink:#f4c3d3; --pink-deep:#d9789a; --pink-soft:#fbe6ee;
+  --line:#ead7df; --muted:#6e5f67; --card:#ffffff;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Figtree","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root{
+  --ink:#f6eef2; --paper:#151116; --pink:#f0b7cb; --pink-deep:#f08fb2; --pink-soft:#2b1e25;
+  --line:#3a2c34; --muted:#b9a8b1; --card:#1f1920; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55;
+  padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px));padding-block:0 56px}
+.wrap{max-width:760px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.brand{display:flex;align-items:center;gap:12px;padding-top:28px;text-decoration:none}
+.mark{width:40px;height:40px;border-radius:50%;background:var(--pink);display:grid;place-items:center;border:2px solid var(--ink)}
+.mark span{font-family:var(--f-display);font-weight:800;font-size:16px;color:#16121a}
+.brand small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.brand strong{font-family:var(--f-display);font-size:19px}
+.hero{padding-block:32px 24px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(32px,7vw,52px);font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--muted);margin:14px 0 0;font-size:17.5px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.jump a{font-size:15px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:7px 14px}
+.jump a:first-child{background:var(--ink);color:var(--paper)}
+section{padding-top:40px;scroll-margin-top:12px}
+section>h2{font-size:clamp(25px,5vw,32px);margin-bottom:8px}
+section>p{margin:0 0 6px}
+.note{background:var(--pink-soft);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15.5px;margin-top:14px}
+.bank{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:12px;overflow:hidden}
+.bank summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 19px var(--f-display)}
+.bank summary::-webkit-details-marker{display:none}
+.bank summary::after{content:"+";font-size:24px;color:var(--pink-deep)}
+.bank[open] summary::after{content:"\2212"}
+.bank .body{padding:0 18px 18px}
+.bank .body p{margin:8px 0 0;font-size:15.5px}
+.dial{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--pink);color:#16121a;text-decoration:none;border-radius:14px;padding:14px 16px;margin-top:10px;font-weight:700}
+.dial code{font:800 20px var(--f-display);letter-spacing:.02em}
+.dial span{font-size:14px;white-space:nowrap}
+.call{display:inline-block;margin-top:10px;margin-right:8px;font-size:15px;font-weight:600;border:1.5px solid var(--ink);border-radius:999px;padding:7px 14px;text-decoration:none}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;background:var(--ink);color:var(--paper);border-radius:999px;padding:3px 10px;margin-top:10px}
+ol.steps{padding-left:22px;margin:14px 0 0}
+ol.steps li{margin-bottom:12px}
+ol.steps li strong{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+input{width:100%;font:inherit;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{font:700 16px var(--f-body);border:0;border-radius:12px;padding:13px 16px;cursor:pointer}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-pink{background:var(--pink);color:#16121a;width:100%;font-size:18px;padding:16px}
+.btn-line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.contact .acts{display:flex;gap:6px;flex-wrap:wrap}
+.contact a,.contact button{font-size:14px;padding:8px 12px;border-radius:999px;text-decoration:none}
+.contact a{background:var(--pink);color:#16121a;font-weight:700}
+#alertOut{margin-top:12px}
+.small{font-size:14px;color:var(--muted)}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:520px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="../"><div class="mark"><span>1C</span></div><div><small>by CW Labs</small><strong>One Chance Safety Kit</strong></div></a>
+
+  <header class="hero">
+    <h1>If you are robbed, block your bank account first.</h1>
+    <p>This free kit helps anyone in Nigeria protect their money from "one chance" robbers today, without waiting for a bank to change anything. Save this page to your home screen and share it with people you love.</p>
+    <nav class="jump">
+      <a href="#block">Block my account</a>
+      <a href="#alert">Alert someone I trust</a>
+      <a href="#limits">Get ready</a>
+      <a href="#after">After a robbery</a>
+    </nav>
+  </header>
+
+  <section id="block">
+    <h2>Block my account</h2>
+    <p>Tap your bank, then tap the code to dial it. Blocking stops money leaving your account. You will need to visit or call your bank to unblock it.</p>
+    <div class="note">If the robbers took your phone, borrow any phone. Some banks below say their code works from any phone. For the others, call the bank's number and tell them you were robbed.</div>
+
+    <details class="bank"><summary>Access Bank</summary><div class="body">
+      <a class="dial" href="tel:%2A901%2A911%23"><code>*901*911#</code><span>Tap to dial</span></a>
+      <span class="tag">Works from any phone</span>
+      <p>Choose option 2, Block Account, then enter the phone number linked to your account.</p>
+      <a class="call" href="tel:07003000000">Call 0700 300 0000</a>
+    </div></details>
+
+    <details class="bank"><summary>FirstBank</summary><div class="body">
+      <p>FirstBank's website does not list a code that blocks your whole account. Call FirstContact and ask them to block it.</p>
+      <a class="call" href="tel:+2348070194190">Call +234 807 019 4190</a>
+      <a class="call" href="tel:02014485500">Call 0201 448 5500</a>
+    </div></details>
+
+    <details class="bank"><summary>GTBank</summary><div class="body">
+      <a class="dial" href="tel:%2A737%2A51%2A74%23"><code>*737*51*74#</code><span>Tap to dial</span></a>
+      <p>This blocks your account. To block your debit card, dial the code below.</p>
+      <a class="dial" href="tel:%2A737%2A51%2A10%23"><code>*737*51*10#</code><span>Block card</span></a>
+      <p>GTBank's site does not say if these work from another phone. Use the phone number linked to your account if you can.</p>
+    </div></details>
+
+    <details class="bank"><summary>Moniepoint</summary><div class="body">
+      <a class="dial" href="tel:%2A5573%2A911%23"><code>*5573*911#</code><span>Tap to dial</span></a>
+      <span class="tag">Works from any phone</span>
+      <p>Blocks your account or card. Moniepoint says blocking this way is free.</p>
+      <a class="call" href="tel:+2342018889990">Call +234 201 888 9990</a>
+    </div></details>
+
+    <details class="bank"><summary>Polaris Bank</summary><div class="body">
+      <p>Polaris lists a code to stop your card. It does not list one for your whole account, so call them too.</p>
+      <a class="dial" href="tel:%2A833%2A4%23"><code>*833*4#</code><span>Stop card</span></a>
+      <a class="call" href="tel:07007652747">Call 0700 765 2747</a>
+    </div></details>
+
+    <details class="bank"><summary>Stanbic IBTC</summary><div class="body">
+      <a class="dial" href="tel:%2A909%2A1%2A911%23"><code>*909*1*911#</code><span>Tap to dial</span></a>
+      <p>Stanbic says to dial this right away to block your account if your phone or SIM is lost or stolen.</p>
+      <a class="call" href="tel:07009099099">Call 0700 909 9099</a>
+    </div></details>
+
+    <details class="bank"><summary>Sterling Bank</summary><div class="body">
+      <p>Sterling's website does not list a block code. It says to call the contact center to switch off USSD on your account.</p>
+      <a class="call" href="tel:07008220000">Call 0700 822 0000</a>
+    </div></details>
+
+    <details class="bank"><summary>UBA</summary><div class="body">
+      <p>UBA lists a code that freezes your debit card. It does not list one for your whole account. You can block the account on UBA's self-service website.</p>
+      <a class="dial" href="tel:%2A919%2A911%23"><code>*919*911#</code><span>Freeze card</span></a>
+      <a class="call" href="https://selfservice.ubagroup.com/selfserviceportal/block-account" rel="noopener">Block account on UBA's site</a>
+    </div></details>
+
+    <details class="bank"><summary>Wema Bank (and ALAT)</summary><div class="body">
+      <a class="dial" href="tel:%2A945%2A911%23"><code>*945*911#</code><span>Tap to dial</span></a>
+      <p>Wema says this switches off your USSD profile or blocks your account.</p>
+    </div></details>
+
+    <details class="bank"><summary>Zenith Bank</summary><div class="body">
+      <a class="dial" href="tel:%2A966%2A911%23"><code>*966*911#</code><span>Tap to dial</span></a>
+      <span class="tag">Works from any phone</span>
+      <p>Stops all money going out of your account. Only a branch visit lifts the block.</p>
+    </div></details>
+
+    <details class="bank"><summary>Other banks and apps</summary><div class="body">
+      <p>We have not yet confirmed a block code on the websites of Ecobank, FCMB, Fidelity, Keystone, Union Bank, OPay, Kuda or PalmPay, so we do not list one here. Call the number on the back of your card or in your bank app, and say you were robbed.</p>
+    </div></details>
+
+    <p class="small" style="margin-top:14px">Every code above was checked on the bank's own website in December 2026. Banks change codes. If a code does not work, call your bank.</p>
+  </section>
+
+  <section id="limits">
+    <h2>Get ready before anything happens</h2>
+    <p>Five minutes today makes a robbery cost you far less.</p>
+    <ol class="steps">
+      <li><strong>Lower your daily transfer limit.</strong>Set it as low as your normal spending in your bank app, or ask at a branch. A robber can only send what your limit allows.</li>
+      <li><strong>Keep savings out of reach.</strong>Move most of your money to a second account that is not on your phone, in the app or on USSD.</li>
+      <li><strong>Lock your SIM with a PIN.</strong>Turn on SIM PIN in your phone settings, so nobody can put your SIM in another phone and reset your bank access.</li>
+      <li><strong>Clean your phone.</strong>Delete PINs and passwords from your notes, photos and messages.</li>
+      <li><strong>Write your block code on paper.</strong>Keep it at home and give a copy to someone you trust, with your bank's name. If your phone is taken, they can block your account for you.</li>
+      <li><strong>Add a trusted contact below.</strong>Then one tap sends them your location if you ever need help.</li>
+    </ol>
+  </section>
+
+  <section id="alert">
+    <h2>Alert someone I trust</h2>
+    <p>Save up to three people. When you need help, tap the pink button. It finds where you are and writes a message, then opens WhatsApp or your text messages for you to send.</p>
+    <div class="note">This is not silent. You still press send, and your phone may show it on screen. Only use it when it is safe. Your contacts stay on this phone and are never sent to us.</div>
+
+    <div class="card">
+      <div class="row">
+        <div><label for="cName">Name</label><input id="cName" autocomplete="off" placeholder="Ada"></div>
+        <div><label for="cPhone">Phone number</label><input id="cPhone" type="tel" inputmode="tel" autocomplete="off" placeholder="0803 000 0000"></div>
+      </div>
+      <div style="margin-top:10px"><label for="myBank">My bank (so they know who to call)</label><input id="myBank" autocomplete="off" placeholder="Access Bank"></div>
+      <div style="margin-top:12px"><button class="btn-ink" id="addBtn" type="button">Save contact</button></div>
+      <div id="list"></div>
+    </div>
+
+    <div class="card">
+      <button class="btn-pink" id="alertBtn" type="button">I need help: send my location</button>
+      <div id="alertOut"></div>
+    </div>
+  </section>
+
+  <section id="after">
+    <h2>After a robbery</h2>
+    <ol class="steps">
+      <li><strong>Get somewhere safe first.</strong>Your money matters less than you do.</li>
+      <li><strong>Block every account and card.</strong>Use the codes above from any phone you can borrow, or ask someone to do it for you.</li>
+      <li><strong>Call every bank you use.</strong>Report fraud and ask them to trace and hold the money that was sent out. The faster you call, the better the chance. Write down the time and the name of the person you spoke to.</li>
+      <li><strong>Block your SIM.</strong>Call your network or visit their office to block the SIM and get a new one with the same number.</li>
+      <li><strong>Report to the police.</strong>Go to the nearest station and ask for a written police report. Banks often ask for it.</li>
+      <li><strong>Write it all down.</strong>The time, the place, the vehicle, what they took, and every transfer your bank can show you.</li>
+      <li><strong>Change your passwords.</strong>From a safe phone or computer, change your email password and any app you were signed in to.</li>
+      <li><strong>Follow up.</strong>If your bank does not settle your complaint, you can take it to the Central Bank of Nigeria's consumer protection team.</li>
+      <li><strong>Talk to someone.</strong>What happened was not your fault.</li>
+    </ol>
+  </section>
+
+  <footer>The One Chance Safety Kit is a free CW Labs project by Princess Akpan-Will. It is general safety information and does not replace advice from your bank. <a href="../">About One Chance</a></footer>
+</div>
+<script src="alert.js"></script>
+</body>
+</html>
